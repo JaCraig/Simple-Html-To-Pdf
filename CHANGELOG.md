@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="4.0.1"></a>
+## [4.0.1](https://www.github.com/JaCraig/Simple-Html-To-Pdf/releases/tag/v4.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([2d2eb18](https://www.github.com/JaCraig/Simple-Html-To-Pdf/commit/2d2eb18884b43f1590e832ecfc880a33f92332ac))
+
+### Other
+
+* Merge pull request #124 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([4b63943](https://www.github.com/JaCraig/Simple-Html-To-Pdf/commit/4b63943d04a482c2256b2a06c08793b094a8ecef))
+* Change Dependabot workflow trigger to pull_request ([8550b90](https://www.github.com/JaCraig/Simple-Html-To-Pdf/commit/8550b90ada3673c049ef67a378e681c4562d01ee))
+
 <a name="4.0.0"></a>
 ## [4.0.0](https://www.github.com/JaCraig/Simple-Html-To-Pdf/releases/tag/v4.0.0) (2026-11-14)
 
